@@ -1,0 +1,5 @@
+versionCode=1007
+versionName=0.8
+sha256=e5b49628c54c1f5d45e1c66f4acf335a0438dfc2e474d9d0ba105c6e18ed5cfb
+size=36996790
+commit=960279a
